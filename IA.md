@@ -2,7 +2,7 @@
 
 J’ai demandé à ChatGPT de m’expliquer le TP, de poursuivre l’implémentation, de lancer les essais et de rédiger le courriel de rendu. L’adaptateur JSON, le squelette du client REST et l’exemple d’exception viennent du cours. ChatGPT a complété le client, adapté le backing bean et la page JSF, et proposé le rôle « Dépanneur Wi-Fi à la maison ».
 
-Les demandes sont résumées ci-dessous pour éviter de publier mes messages d’origine.
+Les demandes ci-dessous sont reformulées en français à partir de mes messages d’origine.
 
 ## 1. Comprendre le sujet et préparer les étapes
 
@@ -10,7 +10,10 @@ Les demandes sont résumées ci-dessous pour éviter de publier mes messages d�
 
 **Raison de l’utilisation de l’IA.** J’ai demandé une explication et un plan de travail.
 
-**Demandes résumées.** Expliquer l’objectif du TP 1, puis donner les étapes pour le terminer.
+**Demandes reformulées en français**
+
+1. J’ai déjà fait cette étape dans un autre contexte. Explique-moi maintenant le but du TP 1.
+2. Comment allons-nous faire ? Donne-moi les étapes pour terminer le TP.
 
 **Réponse de l’IA (extraits)**
 
@@ -26,7 +29,7 @@ Les demandes sont résumées ci-dessous pour éviter de publier mes messages d�
 
 **Raison de l’utilisation de l’IA.** J’ai demandé à ChatGPT de continuer la réalisation. Son intervention a inclus l’écriture du code.
 
-**Demande résumée.** Poursuivre la réalisation du TP 1.
+**Demande reformulée en français.** Continue.
 
 **Réponse de l’IA (extrait)**
 
@@ -40,7 +43,7 @@ Les demandes sont résumées ci-dessous pour éviter de publier mes messages d�
 
 **Raison de l’utilisation de l’IA.** J’ai demandé à ChatGPT de lancer les essais. ChatGPT a configuré la clé déjà existante, effectué les appels et restauré les fichiers modifiés pour les essais.
 
-**Demande résumée.** Configurer l’application et effectuer les essais, avec mon intervention si une étape l’exigeait.
+**Demande reformulée en français.** Fais ces étapes. Si tu as besoin que je fasse quelque chose, dis-le-moi.
 
 **Réponse de l’IA (extrait)**
 
@@ -54,7 +57,7 @@ Les demandes sont résumées ci-dessous pour éviter de publier mes messages d�
 
 **Raison de l’utilisation de l’IA.** J’ai demandé à ChatGPT de préparer le texte et de l’envoyer.
 
-**Demande résumée.** Envoyer le courriel de rendu à l’enseignant.
+**Demande reformulée en français.** Envoie le courriel à l’enseignant.
 
 **Réponse de l’IA (extrait du courriel rédigé)**
 
