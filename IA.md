@@ -2,17 +2,15 @@
 
 J’ai demandé à ChatGPT de m’expliquer le TP, de poursuivre l’implémentation, de lancer les essais et de rédiger le courriel de rendu. L’adaptateur JSON, le squelette du client REST et l’exemple d’exception viennent du cours. ChatGPT a complété le client, adapté le backing bean et la page JSF, et proposé le rôle « Dépanneur Wi-Fi à la maison ».
 
+Les demandes sont résumées ci-dessous pour éviter de publier mes messages d’origine.
+
 ## 1. Comprendre le sujet et préparer les étapes
 
 **Problème rencontré.** Je voulais comprendre le but du TP et l’ordre des étapes.
 
 **Raison de l’utilisation de l’IA.** J’ai demandé une explication et un plan de travail.
 
-**Prompts utilisés**
-
-> dja dert hadi ms f haja khra db goli chno le but men tp1
-
-> comment en va le faire donner moi les etape pour terminer le tp
+**Demandes résumées.** Expliquer l’objectif du TP 1, puis donner les étapes pour le terminer.
 
 **Réponse de l’IA (extraits)**
 
@@ -28,9 +26,7 @@ J’ai demandé à ChatGPT de m’expliquer le TP, de poursuivre l’implémenta
 
 **Raison de l’utilisation de l’IA.** J’ai demandé à ChatGPT de continuer la réalisation. Son intervention a inclus l’écriture du code.
 
-**Prompt utilisé (instruction de poursuivre)**
-
-> kemel
+**Demande résumée.** Poursuivre la réalisation du TP 1.
 
 **Réponse de l’IA (extrait)**
 
@@ -44,9 +40,7 @@ J’ai demandé à ChatGPT de m’expliquer le TP, de poursuivre l’implémenta
 
 **Raison de l’utilisation de l’IA.** J’ai demandé à ChatGPT de lancer les essais. ChatGPT a configuré la clé déjà existante, effectué les appels et restauré les fichiers modifiés pour les essais.
 
-**Prompt utilisé**
-
-> dkhol nta dir hadchi men thtajni fchi tache qui y nessesere pour moi le faire tu le dit
+**Demande résumée.** Configurer l’application et effectuer les essais, avec mon intervention si une étape l’exigeait.
 
 **Réponse de l’IA (extrait)**
 
@@ -60,9 +54,7 @@ J’ai demandé à ChatGPT de m’expliquer le TP, de poursuivre l’implémenta
 
 **Raison de l’utilisation de l’IA.** J’ai demandé à ChatGPT de préparer le texte et de l’envoyer.
 
-**Prompt utilisé pour l’envoi**
-
-> seftlo lmail
+**Demande résumée.** Envoyer le courriel de rendu à l’enseignant.
 
 **Réponse de l’IA (extrait du courriel rédigé)**
 
